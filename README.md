@@ -21,4 +21,7 @@ Tested REST APIs using Postman.
 Postman
 
 ## Skills:
-API Testing, Postman, REST API, JSON Validation
+- API Testing  
+- Postman  
+- REST API  
+- JSON Validation  n
